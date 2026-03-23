@@ -12,7 +12,7 @@
 	<img width="26" src="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.2/svgs/solid/list-check.svg" alt="Checklist Icon" />
 </p>
 
-<p align="center"><sub>Icon style from Font Awesome (<b>React Icons fa set compatible</b>)</sub></p>
+
 
 ![Difficulty](https://img.shields.io/badge/Level-Beginner-success)
 ![Runtime](https://img.shields.io/badge/Runtime-CLI-lightgrey)
