@@ -44,6 +44,36 @@ python3 CeaserCipher.py
 - Character-wise output table
 - Non-alphabet characters preserved
 
+## Encrypt Process (Example)
+
+Input text: `HELLO`  
+Shift key: `3`
+
+| Position | Plain | Shift | Cipher |
+|---:|---|---:|---|
+| 1 | H | +3 | K |
+| 2 | E | +3 | H |
+| 3 | L | +3 | O |
+| 4 | L | +3 | O |
+| 5 | O | +3 | R |
+
+**Encrypted output:** `KHOOR`
+
+## Decrypt Process (Example)
+
+Cipher text: `KHOOR`  
+Shift key: `3`
+
+| Position | Cipher | Shift | Plain |
+|---:|---|---:|---|
+| 1 | K | -3 | H |
+| 2 | H | -3 | E |
+| 3 | O | -3 | L |
+| 4 | O | -3 | L |
+| 5 | R | -3 | O |
+
+**Decrypted output:** `HELLO`
+
 ## Follow on YouTube
 
 🎥 [DeveloperXgmaer](https://www.youtube.com/@developerXgmaer)

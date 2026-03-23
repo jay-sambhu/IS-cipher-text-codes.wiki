@@ -38,6 +38,34 @@ python3 RailfnceCipher.py
 - Matrix-based encryption/decryption
 - Rail index shown in output table
 
+## Encrypt Process (Example)
+
+Input text: `WEAREDISCOVEREDFLEEATONCE`  
+Rails: `3`
+
+Zig-zag rail placement (indices shown conceptually):
+
+| Rail 1 | Rail 2 | Rail 3 |
+|---|---|---|
+| W . . . E . . . C . . . R . . . L . . . T . . . E | . E . R . D . S . O . E . E . F . E . A . O . C . | . . A . . . I . . . V . . . D . . . E . . . N . . |
+
+Read row by row to get cipher:
+
+**Encrypted output:** `WECRLTEERDSOEEFEAOCAIVDEN`
+
+## Decrypt Process (Example)
+
+Cipher text: `WECRLTEERDSOEEFEAOCAIVDEN`  
+Rails: `3`
+
+| Step | Action |
+|---:|---|
+| 1 | Mark zig-zag path positions using `*` |
+| 2 | Fill cipher letters row-wise into marked positions |
+| 3 | Traverse zig-zag path to rebuild original text |
+
+**Decrypted output:** `WEAREDISCOVEREDFLEEATONCE`
+
 ## Follow on YouTube
 
 🎥 [DeveloperXgmaer](https://www.youtube.com/@developerXgmaer)

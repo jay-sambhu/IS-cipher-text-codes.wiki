@@ -38,6 +38,38 @@ python3 StreamCipher.py
 - Encrypted output in bytes and hex
 - Reversible decryption using the same key
 
+## Encrypt Process (Example)
+
+Input text: `HELLO`  
+Key: `KEY`  
+Repeated key stream: `KEYKE`
+
+| Pos | Plain Char | Plain Byte | Key Char | Key Byte | XOR Result (Cipher Byte) |
+|---:|---|---:|---|---:|---:|
+| 1 | H | 72 | K | 75 | 3 |
+| 2 | E | 69 | E | 69 | 0 |
+| 3 | L | 76 | Y | 89 | 21 |
+| 4 | L | 76 | K | 75 | 7 |
+| 5 | O | 79 | E | 69 | 10 |
+
+**Encrypted bytes:** `b'\\x03\\x00\\x15\\x07\\n'`  
+**Encrypted hex:** `030015070a`
+
+## Decrypt Process (Example)
+
+Cipher bytes: `03 00 15 07 0A`  
+Key stream: `KEYKE`
+
+| Pos | Cipher Byte | Key Byte | XOR Result (Plain Byte) | Plain Char |
+|---:|---:|---:|---:|---|
+| 1 | 3 | 75 | 72 | H |
+| 2 | 0 | 69 | 69 | E |
+| 3 | 21 | 89 | 76 | L |
+| 4 | 7 | 75 | 76 | L |
+| 5 | 10 | 69 | 79 | O |
+
+**Decrypted output:** `HELLO`
+
 > [!IMPORTANT]
 > This is educational and not suitable for modern production security.
 

@@ -41,6 +41,50 @@ python3 PlayfairCipher.py
 - Pair-by-pair transformation output
 - Encryption and decryption tables
 
+## Encrypt Process (Example)
+
+Run with:
+
+```bash
+python3 PlayfairCipher.py
+```
+
+Use:
+- Key: `PLAYFAIREXAMPLE`
+- Mode: `e`
+- Plain text: `HIDETHEGOLD`
+
+Prepared digraphs (as per code rules): `HI DE TH EG OL DX`
+
+| Pair | Rule Used | Output Pair |
+|---|---|---|
+| HI | Rectangle/Same row/column rule (based on matrix) | BM |
+| DE | Rectangle/Same row/column rule (based on matrix) | OD |
+| TH | Rectangle/Same row/column rule (based on matrix) | ZB |
+| EG | Rectangle/Same row/column rule (based on matrix) | XD |
+| OL | Rectangle/Same row/column rule (based on matrix) | NA |
+| DX | Rectangle/Same row/column rule (based on matrix) | BE |
+
+**Encrypted output:** `BMODZBXDNABE...` (continues based on full input)
+
+## Decrypt Process (Example)
+
+Use:
+- Key: `PLAYFAIREXAMPLE`
+- Mode: `d`
+- Cipher text: output from encryption
+
+| Pair | Reverse Rule | Plain Pair |
+|---|---|---|
+| BM | Same matrix rule in decrypt direction | HI |
+| OD | Same matrix rule in decrypt direction | DE |
+| ZB | Same matrix rule in decrypt direction | TH |
+| XD | Same matrix rule in decrypt direction | EG |
+| NA | Same matrix rule in decrypt direction | OL |
+| BE | Same matrix rule in decrypt direction | DX |
+
+**Decrypted output:** original text (with Playfair padding/format rules applied).
+
 ## Follow on YouTube
 
 🎥 [DeveloperXgmaer](https://www.youtube.com/@developerXgmaer)
