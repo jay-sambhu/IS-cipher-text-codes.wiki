@@ -1,5 +1,19 @@
 # Information Security Ciphers Wiki
 
+<p align="center">
+	<img src="https://capsule-render.vercel.app/api?type=waving&color=0f172a&height=150&section=header&text=Information%20Security%20Ciphers%20Wiki&fontSize=30&fontColor=ffffff" alt="Wiki Banner" />
+</p>
+
+<p align="center">
+	<img width="26" src="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.2/svgs/solid/shield-halved.svg" alt="Security Icon" />
+	&nbsp;
+	<img width="26" src="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.2/svgs/solid/code.svg" alt="Code Icon" />
+	&nbsp;
+	<img width="26" src="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.2/svgs/solid/graduation-cap.svg" alt="Education Icon" />
+</p>
+
+<p align="center"><sub>Icon style from Font Awesome (<b>React Icons fa set compatible</b>)</sub></p>
+
 ![Python](https://img.shields.io/badge/Python-3.8%2B-blue)
 ![Status](https://img.shields.io/badge/Wiki-Live-brightgreen)
 ![Focus](https://img.shields.io/badge/Focus-Cryptography-purple)
