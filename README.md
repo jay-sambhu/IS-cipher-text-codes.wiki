@@ -41,6 +41,7 @@ git push
 - Open: `https://github.com/jay-sambhu/IS-cipher-text-codes/wiki`
 - Confirm navigation appears from `_Sidebar`
 - Confirm footer appears from `_Footer`
+- Confirm YouTube link appears in `Home`, `_Footer`, and `_Sidebar`
 
 ## Notes
 - `Home.md` becomes your wiki landing page.
