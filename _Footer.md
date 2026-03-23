@@ -5,7 +5,7 @@
 ### Contact
 - GitHub: https://github.com/jay-sambhu
 - YouTube: https://www.youtube.com/@developerXgmaer
-- Email: your-email@example.com
+- Email: dellizulter@gmail.com
 
 ### License
 This project is licensed under the MIT License.  
