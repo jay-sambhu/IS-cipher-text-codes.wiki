@@ -12,3 +12,6 @@ Playfair Cipher encrypts letter pairs (digraphs) using a 5x5 key matrix.
 - Key matrix generation
 - Stepwise pair transformation
 - Encryption/decryption tables
+
+## Follow on YouTube
+- https://www.youtube.com/@developerXgmaer

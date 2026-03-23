@@ -14,3 +14,6 @@ This implementation uses XOR between plaintext bytes and a repeated key stream.
 
 ## Note
 This is an educational stream-cipher model, not a production-secure design.
+
+## Follow on YouTube
+- https://www.youtube.com/@developerXgmaer

@@ -12,3 +12,6 @@ Vigenère Cipher uses a repeating keyword to apply varying Caesar shifts.
 - Encryption/decryption support
 - Tabula Recta (Vigenère square) display
 - Per-character transformation table
+
+## Follow on YouTube
+- https://www.youtube.com/@developerXgmaer
