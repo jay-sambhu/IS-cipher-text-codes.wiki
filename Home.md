@@ -21,3 +21,8 @@ This project includes:
 
 ## Project Goal
 This repository is intended for educational use to learn encryption and decryption logic with readable, step-by-step terminal output.
+
+## Watch on YouTube
+For walkthroughs and related coding content, visit the channel:
+
+- [DeveloperXgmaer](https://www.youtube.com/@developerXgmaer)
