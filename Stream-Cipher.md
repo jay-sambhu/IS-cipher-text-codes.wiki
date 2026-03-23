@@ -1,19 +1,32 @@
 # Stream Cipher (XOR)
 
+![Type](https://img.shields.io/badge/Type-Stream%20Cipher-blue)
+![Operation](https://img.shields.io/badge/Operation-XOR-red)
+
 ## Overview
-This implementation uses XOR between plaintext bytes and a repeated key stream.
+
+This implementation encrypts plaintext bytes using XOR with a repeated key stream.
 
 ## Inputs
+
 - Text
-- Key (non-empty)
+- Non-empty key
 
-## Features in This Project
-- Byte-level XOR encryption
-- Hex display for encrypted bytes
-- XOR decryption to recover original text
+## Run
 
-## Note
-This is an educational stream-cipher model, not a production-secure design.
+```bash
+python3 StreamCipher.py
+```
+
+## Features
+
+- Byte-level XOR processing
+- Encrypted output in bytes and hex
+- Reversible decryption using the same key
+
+> [!IMPORTANT]
+> This is educational and not suitable for modern production security.
 
 ## Follow on YouTube
-- https://www.youtube.com/@developerXgmaer
+
+🎥 [DeveloperXgmaer](https://www.youtube.com/@developerXgmaer)

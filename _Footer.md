@@ -2,6 +2,9 @@
 
 © 2026 Jay Sambhu. All rights reserved.
 
+![Built With Python](https://img.shields.io/badge/Built%20With-Python-blue)
+![Wiki Status](https://img.shields.io/badge/Wiki-Active-brightgreen)
+
 ### Contact
 - GitHub: https://github.com/jay-sambhu
 - YouTube: https://www.youtube.com/@developerXgmaer

@@ -1,19 +1,39 @@
 # Getting Started
 
+![Difficulty](https://img.shields.io/badge/Level-Beginner-success)
+![Runtime](https://img.shields.io/badge/Runtime-CLI-lightgrey)
+
 ## Requirements
+
 - Python 3.8 or newer
 
-## Run Scripts
-Use terminal commands:
+## Quick Run
 
-- python3 CeaserCipher.py
-- python3 PlayfairCipher.py
-- python3 RailfnceCipher.py
-- python3 VigenereCipher.py
-- python3 StreamCipher.py
+```bash
+python3 CeaserCipher.py
+python3 PlayfairCipher.py
+python3 RailfnceCipher.py
+python3 VigenereCipher.py
+python3 StreamCipher.py
+```
 
-## General Flow
-1. Enter text.
-2. Enter key/shift/rails.
-3. Choose encrypt or decrypt (where applicable).
-4. Review output tables and final result.
+## Learning Workflow
+
+1. Enter input text
+2. Provide algorithm key (shift/key/rails)
+3. Choose encryption or decryption mode
+4. Review table output and final result
+
+## Suggested Order
+
+| Step | Cipher | Why First? |
+|---|---|---|
+| 1 | Caesar | Easiest shift logic |
+| 2 | Vigenère | Repeating-key substitution |
+| 3 | Rail Fence | Intro to transposition |
+| 4 | Playfair | Pair-based matrix rules |
+| 5 | Stream XOR | Byte-level cipher concept |
+
+## Watch on YouTube
+
+🎥 [DeveloperXgmaer](https://www.youtube.com/@developerXgmaer)

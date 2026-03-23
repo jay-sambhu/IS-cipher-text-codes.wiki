@@ -1,13 +1,19 @@
 # Security Notes
 
-## Important
-These ciphers are classic algorithms useful for learning cryptography history and logic.
+![Safety](https://img.shields.io/badge/Security-Educational%20Only-critical)
 
-## Not Recommended for Modern Security
-Do not use these implementations for real-world secure communication, sensitive data protection, or compliance-critical systems.
+> [!WARNING]
+> These ciphers are classic and useful for learning, but not safe for real-world modern security.
 
-## Use Cases
-- Classroom labs
-- Assignment demonstrations
-- Algorithm understanding
-- Cryptography practice
+## Recommended Use Cases
+
+- Classroom and lab demonstrations
+- Assignment practice
+- Cipher logic understanding
+- Historical cryptography study
+
+## Avoid for Real Systems
+
+- Sensitive data encryption
+- Compliance or enterprise security workflows
+- Production communication channels

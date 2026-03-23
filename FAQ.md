@@ -1,13 +1,16 @@
 # FAQ
 
 ## Why are some outputs uppercase?
-Some algorithms normalize text to uppercase for consistent alphabet operations.
+Some algorithms normalize input to uppercase for consistent alphabet indexing.
 
-## Why is X inserted in Playfair?
-X is used to separate repeated letters in a pair and to pad odd-length inputs.
+## Why does Playfair insert `X`?
+`X` handles repeated letters in a pair and pads odd-length text.
 
-## Why is Stream Cipher output shown in bytes/hex?
-XOR operates on bytes, so raw encrypted output is non-printable and best shown as bytes/hex.
+## Why does Stream Cipher show bytes/hex output?
+XOR works on bytes, and encrypted bytes may be non-printable as plain text.
 
-## Why does Rail Fence need rails >= 2?
-With one rail, no transposition happens and encryption is ineffective.
+## Why must Rail Fence rails be at least 2?
+With one rail, zig-zag transposition does not occur, so encryption effect is lost.
+
+## Is this wiki enough for exam prep?
+Yes for conceptual understanding and demos, but also practice manual steps for each algorithm.

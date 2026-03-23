@@ -1,21 +1,35 @@
 # Caesar Cipher
 
+![Type](https://img.shields.io/badge/Type-Substitution-blue)
+![Key](https://img.shields.io/badge/Key-Integer-orange)
+
 ## Overview
-Caesar Cipher shifts each alphabet character by a fixed numeric key.
+
+Caesar Cipher shifts each letter by a fixed number of positions in the alphabet.
 
 ## Inputs
+
 - Plain text
 - Shift value (integer)
 
-## Features in This Project
-- Encryption and decryption
-- Character-by-character table output
-- Preserves non-alphabetic characters
+## Run
+
+```bash
+python3 CeaserCipher.py
+```
 
 ## Example
-- Input: HELLO
-- Shift: 3
-- Output: KHOOR
+
+| Input | Shift | Output |
+|---|---:|---|
+| HELLO | 3 | KHOOR |
+
+## Features
+
+- Encryption and decryption mode
+- Character-wise output table
+- Non-alphabet characters preserved
 
 ## Follow on YouTube
-- https://www.youtube.com/@developerXgmaer
+
+🎥 [DeveloperXgmaer](https://www.youtube.com/@developerXgmaer)

@@ -1,17 +1,32 @@
 # Playfair Cipher
 
+![Type](https://img.shields.io/badge/Type-Digraph%20Substitution-blue)
+![Matrix](https://img.shields.io/badge/Matrix-5x5-purple)
+
 ## Overview
-Playfair Cipher encrypts letter pairs (digraphs) using a 5x5 key matrix.
 
-## Rules
-- I/J are treated as the same letter.
-- Repeated letters in a pair are split using X.
-- Odd-length text is padded with X.
+Playfair encrypts text as letter pairs using a key-based 5x5 matrix.
 
-## Features in This Project
+## Run
+
+```bash
+python3 PlayfairCipher.py
+```
+
+## Core Rules
+
+| Rule | Behavior |
+|---|---|
+| I/J merge | `J` is treated as `I` |
+| Repeated pair letters | Insert `X` between duplicates |
+| Odd text length | Pad with `X` |
+
+## Features
+
 - Key matrix generation
-- Stepwise pair transformation
-- Encryption/decryption tables
+- Pair-by-pair transformation output
+- Encryption and decryption tables
 
 ## Follow on YouTube
-- https://www.youtube.com/@developerXgmaer
+
+🎥 [DeveloperXgmaer](https://www.youtube.com/@developerXgmaer)

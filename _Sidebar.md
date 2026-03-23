@@ -22,3 +22,6 @@
 - [README](https://github.com/jay-sambhu/IS-cipher-text-codes/blob/main/README.md)
 - [Issues](https://github.com/jay-sambhu/IS-cipher-text-codes/issues)
 - [YouTube Channel](https://www.youtube.com/@developerXgmaer)
+
+### Learning Path
+- [Getting Started](Getting-Started) → [Caesar Cipher](Caesar-Cipher) → [Vigenère Cipher](Vigenere-Cipher)
