@@ -17,6 +17,13 @@
 ![Type](https://img.shields.io/badge/Type-Substitution-blue)
 ![Key](https://img.shields.io/badge/Key-Integer-orange)
 
+## Try This Input/Output (Quick Lab)
+
+| Mode | Input | Key | Output |
+|---|---|---:|---|
+| Encrypt | HELLO | 3 | KHOOR |
+| Decrypt | KHOOR | 3 | HELLO |
+
 ## Overview
 
 Caesar Cipher shifts each letter by a fixed number of positions in the alphabet.

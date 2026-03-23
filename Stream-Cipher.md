@@ -17,6 +17,13 @@
 ![Type](https://img.shields.io/badge/Type-Stream%20Cipher-blue)
 ![Operation](https://img.shields.io/badge/Operation-XOR-red)
 
+## Try This Input/Output (Quick Lab)
+
+| Mode | Input | Key | Output |
+|---|---|---|---|
+| Encrypt | HELLO | KEY | bytes: `b'\\x03\\x00\\x15\\x07\\n'`, hex: `030015070a` |
+| Decrypt | hex `030015070a` (same key stream) | KEY | HELLO |
+
 ## Overview
 
 This implementation encrypts plaintext bytes using XOR with a repeated key stream.

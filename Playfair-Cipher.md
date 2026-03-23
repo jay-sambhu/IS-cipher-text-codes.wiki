@@ -17,6 +17,13 @@
 ![Type](https://img.shields.io/badge/Type-Digraph%20Substitution-blue)
 ![Matrix](https://img.shields.io/badge/Matrix-5x5-purple)
 
+## Try This Input/Output (Quick Lab)
+
+| Mode | Input | Key | Output |
+|---|---|---|---|
+| Encrypt | HIDETHEGOLD | PLAYFAIREXAMPLE | BMODZBXDNABE... |
+| Decrypt | BMODZBXDNABE... | PLAYFAIREXAMPLE | HIDETHEGOLD (Playfair formatting rules apply) |
+
 ## Overview
 
 Playfair encrypts text as letter pairs using a key-based 5x5 matrix.

@@ -17,6 +17,13 @@
 ![Type](https://img.shields.io/badge/Type-Polyalphabetic-blue)
 ![Key](https://img.shields.io/badge/Key-Word-green)
 
+## Try This Input/Output (Quick Lab)
+
+| Mode | Input | Key | Output |
+|---|---|---|---|
+| Encrypt | ATTACKATDAWN | LEMON | LXFOPVEFRNHR |
+| Decrypt | LXFOPVEFRNHR | LEMON | ATTACKATDAWN |
+
 ## Overview
 
 Vigenère applies Caesar-style shifts using a repeating alphabetic key.

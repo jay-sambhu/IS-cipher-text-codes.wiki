@@ -17,6 +17,13 @@
 ![Type](https://img.shields.io/badge/Type-Transposition-blue)
 ![Parameter](https://img.shields.io/badge/Parameter-Rails-orange)
 
+## Try This Input/Output (Quick Lab)
+
+| Mode | Input | Rails | Output |
+|---|---|---:|---|
+| Encrypt | WEAREDISCOVEREDFLEEATONCE | 3 | WECRLTEERDSOEEFEAOCAIVDEN |
+| Decrypt | WECRLTEERDSOEEFEAOCAIVDEN | 3 | WEAREDISCOVEREDFLEEATONCE |
+
 ## Overview
 
 Rail Fence writes text in a zig-zag pattern across rails, then reads row-wise.
