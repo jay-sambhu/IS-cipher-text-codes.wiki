@@ -9,6 +9,7 @@
 - [Rail Fence Cipher](Rail-Fence-Cipher)
 - [Vigenère Cipher](Vigenere-Cipher)
 - [Stream Cipher](Stream-Cipher)
+- [Feistel Cipher](Feistel-Cipher)
 
 ### Project Docs
 - [Security Notes](Security-Notes)

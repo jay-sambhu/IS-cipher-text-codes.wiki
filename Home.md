@@ -25,7 +25,7 @@
 |---|---|
 | Purpose | Learn encryption/decryption through practical scripts |
 | Audience | Students, beginners, and cybersecurity learners |
-| Algorithms | Caesar, Playfair, Rail Fence, Vigenère, Stream XOR |
+| Algorithms | Caesar, Playfair, Rail Fence, Vigenère, Stream XOR, Feistel |
 | Style | Step-by-step terminal outputs and educational flow |
 
 ## Explore Pages
@@ -37,6 +37,7 @@
 |  | [Rail Fence Cipher](Rail-Fence-Cipher) |  |
 |  | [Vigenère Cipher](Vigenere-Cipher) |  |
 |  | [Stream Cipher](Stream-Cipher) |  |
+|  | [Feistel Cipher](Feistel-Cipher) |  |
 
 ## Why This Wiki?
 

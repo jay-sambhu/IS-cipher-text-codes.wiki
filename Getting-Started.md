@@ -27,6 +27,7 @@ python3 PlayfairCipher.py
 python3 RailfnceCipher.py
 python3 VigenereCipher.py
 python3 StreamCipher.py
+python3 FeistelCipher.py
 ```
 
 ## Learning Workflow
@@ -45,6 +46,7 @@ python3 StreamCipher.py
 | 3 | Rail Fence | Intro to transposition |
 | 4 | Playfair | Pair-based matrix rules |
 | 5 | Stream XOR | Byte-level cipher concept |
+| 6 | Feistel | Block-cipher round structure |
 
 ## Watch on YouTube
 
